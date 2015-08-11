@@ -2,6 +2,15 @@
 
 ## Playing the Quiz
 Quizzes have 
+ - questions
+ - names
+ - descriptions
+ - associated media
+ - tags/categories
+ - difficulty rating
+ - private/public flag
+ - access model?
+ - authors/editors, etc.
 
 ### questions 
 and questions have 
