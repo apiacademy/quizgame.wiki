@@ -1,7 +1,7 @@
 # Captured Ideas on the Domain
 
 ## Playing the Quiz
-Quizzes have 
+Quizzes have: 
  - questions
  - names
  - descriptions
@@ -13,7 +13,7 @@ Quizzes have
  - authors/editors, etc.
 
 ### questions 
-and questions have 
+questions have: 
  - choices, 
  - correct answers, 
  - description, 
@@ -22,7 +22,7 @@ and questions have
  - order (one might bve random)
 
 ### players
-players have 
+players have: 
  - names
  - avatar
  - scores
@@ -30,6 +30,7 @@ players have
  - history (of all actions)
 
 ### quiz master (at game time)
+quiz master does:
  - administer the quiz
  - start quiz
  - skip questions
@@ -37,7 +38,7 @@ players have
  - pause the game (in the middle of a question)
 
 ### quiz agent
-player uses to interface with the game
+player uses quiz agent to interface with the game:
  - record user choices
  - send them to the server
  - provide feedback 
