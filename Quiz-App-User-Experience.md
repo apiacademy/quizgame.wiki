@@ -5,3 +5,5 @@ We may not have control of the client application design, but the API should sup
 * The app UI design should reflect the purpose of the quiz.  For example:
     * a quiz that promotes social learning may have a client that only provides answer buttons (a la getkahoot.com)
     * a quiz that is designed for personal, on-demand learning may provide questions, answers and hints within the user interface
+    * a survey that is not scored (no correct answers) -- a way to gather input/opinions.
+    * competitive experience that pits players against each other for a valuable prize.
