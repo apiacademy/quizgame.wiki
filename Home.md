@@ -1,6 +1,7 @@
 1. [[Audience Definition]]
 1. [[Elevator Pitch]]
-(inspired by getkahoot.com)
+
+_(inspired by getkahoot.com)_
 Quiz games are an entertaining and effective way for students to learn new concepts, but finding an online quiz that creates just the right learning experience is difficult.
 The Quiz Game API aims to support a quiz applications in an extensible, evolvable and effective manner.  
 
