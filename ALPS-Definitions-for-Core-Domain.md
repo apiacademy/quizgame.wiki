@@ -1,0 +1,1 @@
+# ALPS Documents for QuizGame Domain
