@@ -1,6 +1,6 @@
 # Captured Ideas on the Domain
 
-## Playing the Quiz
+## Quiz
 Quizzes have: 
  - questions
  - names
@@ -28,6 +28,23 @@ players have:
  - scores
  - unique identifier (possibly)
  - history (of all actions)
+
+### teams
+ - names
+ - members (players)
+ - team score
+ - team captain
+ - structure
+ - avatar/mascot
+ - description
+ - handicap
+
+### organizations
+ - name
+ - description
+ - teams
+ - players
+ - authors (for editing) who can edit/author quizzes for this org?
 
 ### quiz master (at game time)
 quiz master does:
@@ -64,3 +81,9 @@ player uses quiz agent to interface with the game:
  - server provides default, client can override it
  - question start/finish
  - # of answers changes over time (choice list starts to diminish over time, might affect scoring)
+
+### stats model
+ - teams standings
+ - season
+ - brackets
+ - elimination
